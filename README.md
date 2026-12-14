@@ -134,6 +134,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/khushwant-Singh-Rajawat/LeetCode-Problem-vault/tree/master/0169-majority-element) |
+| [1603-design-parking-system](https://github.com/khushwant-Singh-Rajawat/LeetCode-Problem-vault/tree/master/1603-design-parking-system) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -155,6 +156,7 @@
 | [0068-text-justification](https://github.com/khushwant-Singh-Rajawat/LeetCode-Problem-vault/tree/master/0068-text-justification) |
 | [0566-reshape-the-matrix](https://github.com/khushwant-Singh-Rajawat/LeetCode-Problem-vault/tree/master/0566-reshape-the-matrix) |
 | [0867-transpose-matrix](https://github.com/khushwant-Singh-Rajawat/LeetCode-Problem-vault/tree/master/0867-transpose-matrix) |
+| [1603-design-parking-system](https://github.com/khushwant-Singh-Rajawat/LeetCode-Problem-vault/tree/master/1603-design-parking-system) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/khushwant-Singh-Rajawat/LeetCode-Problem-vault/tree/master/2022-convert-1d-array-into-2d-array) |
 ## String
 |  |
@@ -339,4 +341,5 @@
 |  |
 | ------- |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/khushwant-Singh-Rajawat/LeetCode-Problem-vault/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [1603-design-parking-system](https://github.com/khushwant-Singh-Rajawat/LeetCode-Problem-vault/tree/master/1603-design-parking-system) |
 <!---LeetCode Topics End-->
